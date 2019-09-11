@@ -8,3 +8,4 @@ Welcome to the nl2sql-demo wiki!
 5. http://www.iaees.org/publications/journals/selforganizology/articles/2016-3(3)/algorithm-to-transform-natural-language-into-SQL-queries.pdf
 6. https://www.researchgate.net/profile/Shravankumar_Hiregoudar/publication/330619143_Speech_to_SQL_Generator-A_Voice_Based_Approach/links/5c4aae0e299bf12be3e1a987/Speech-to-SQL-Generator-A-Voice-Based-Approach.pdf
 7. https://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/45791.pdf
+8. https://arxiv.org/pdf/1804.00401.pdf
