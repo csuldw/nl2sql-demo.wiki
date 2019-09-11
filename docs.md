@@ -11,3 +11,5 @@ Welcome to the nl2sql-demo wiki!
 8. https://arxiv.org/pdf/1804.00401.pdf
 9. https://arxiv.org/pdf/1704.08760.pdf
 10. http://www.cs.utexas.edu/users/ml/nldata/geoquery.html
+11. [Learning Executable Semantic Parsers for
+Natural Language Understanding](https://cs.stanford.edu/~pliang/papers/executable-cacm2016.pdf)
