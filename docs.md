@@ -10,3 +10,4 @@ Welcome to the nl2sql-demo wiki!
 7. https://static.googleusercontent.com/media/research.google.com/zh-CN//pubs/archive/45791.pdf
 8. https://arxiv.org/pdf/1804.00401.pdf
 9. https://arxiv.org/pdf/1704.08760.pdf
+10. http://www.cs.utexas.edu/users/ml/nldata/geoquery.html
